@@ -26,7 +26,7 @@ export default function Services() {
   ];
 
   return (
-    <section className="relative py-32 px-6">
+    <section id="services" className="relative py-32 px-6 pt-40 scroll-mt-20">
       <div className="max-w-7xl mx-auto">
         <div className="mb-20">
           <motion.h2

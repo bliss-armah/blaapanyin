@@ -5,7 +5,10 @@ import { Send } from "lucide-react";
 
 export default function Contact() {
   return (
-    <section className="py-32 px-6 relative overflow-hidden">
+    <section
+      id="contact"
+      className="py-32 px-6 relative overflow-hidden scroll-mt-20"
+    >
       {/* Background elements */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/5 rounded-full blur-[120px] pointer-events-none" />
 

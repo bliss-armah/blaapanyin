@@ -20,7 +20,7 @@ export default function GalleryPreview() {
   ];
 
   return (
-    <section className="py-32 px-6 bg-[#0a0a0a]">
+    <section id="works" className="py-32 px-6 bg-[#0a0a0a] scroll-mt-20">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
           <div>
@@ -48,9 +48,18 @@ export default function GalleryPreview() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <button className="inline-flex items-center gap-2 text-white border-b border-white/20 pb-1 hover:border-white transition-colors">
-              View full portfolio <ArrowUpRight className="w-4 h-4" />
-            </button>
+            <a
+              href="#services"
+              onClick={(e) => {
+                e.preventDefault();
+                document
+                  .getElementById("services")
+                  ?.scrollIntoView({ behavior: "smooth" });
+              }}
+              className="inline-flex items-center gap-2 text-white border-b border-white/20 pb-1 hover:border-white transition-colors cursor-pointer"
+            >
+              View all services <ArrowUpRight className="w-4 h-4" />
+            </a>
           </motion.div>
         </div>
 

@@ -63,13 +63,31 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
         >
-          <button className="glow-border group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-primary px-8 py-4 text-sm font-medium text-black transition-all hover:bg-white/90">
+          <a
+            href="#works"
+            onClick={(e) => {
+              e.preventDefault();
+              document
+                .getElementById("works")
+                ?.scrollIntoView({ behavior: "smooth" });
+            }}
+            className="glow-border group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-primary px-8 py-4 text-sm font-medium text-black transition-all hover:bg-white/90"
+          >
             View Our Work
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-          </button>
-          <button className="group inline-flex items-center justify-center gap-2 rounded-full border border-white/10 px-8 py-4 text-sm font-medium text-white transition-all hover:bg-white/5">
+          </a>
+          <a
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              document
+                .getElementById("contact")
+                ?.scrollIntoView({ behavior: "smooth" });
+            }}
+            className="group inline-flex items-center justify-center gap-2 rounded-full border border-white/10 px-8 py-4 text-sm font-medium text-white transition-all hover:bg-white/5"
+          >
             Get in Touch
-          </button>
+          </a>
         </motion.div>
       </div>
     </section>
